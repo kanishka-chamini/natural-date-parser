@@ -1,0 +1,136 @@
+# ===============================
+# SINHALA NATURAL DATE DICTIONARY
+# ===============================
+
+# === Relative Days ===
+අද=today
+අදට=today
+හෙට=tomorrow
+හෙටට=tomorrow
+ඊයේ=yesterday
+ඊයේක=yesterday
+පෙරදින=day before yesterday
+පෙරහ්=day before yesterday
+පසු=after
+පසුව=after
+ඉඳලා=in
+ඉදිරියට=next
+පසුගිය=last
+කලින්=before
+
+# === Weekdays ===
+සඳුදා=monday
+අඟහරුවාදා=tuesday
+බදාදා=wednesday
+බ්‍රහස්පතින්දා=thursday
+සිකුරාදා=friday
+සෙනසුරාදා=saturday
+ඉරිදා=sunday
+
+# === Weekdays Short Forms ===
+සඳු=monday
+අග=tuesday
+බදා=wednesday
+බ්‍රහස්පතින්=thursday
+සිකු=friday
+සෙන=saturday
+ඉරි=sunday
+
+# === Months ===
+ජනවාරි=january
+පෙබරවාරි=february
+මාර්තු=march
+අප්‍රේල්=april
+මැයි=may
+ජූනි=june
+ජූලි=july
+අගෝස්තු=august
+සැප්තැම්බර්=september
+ඔක්තෝබර්=october
+නොවැම්බර්=november
+දෙසැම්බර්=december
+
+# === Times of Day ===
+උදේ=morning
+පෙරවරු=morning
+පස්වරු=afternoon
+ප.ව=afternoon
+සවස=evening
+රාත්‍රී=night
+රාත්‍රි=night
+අලුයම=dawn
+මැදියම=midnight
+දවල්=noon
+බෙහෙවින්=late
+
+# === Combined Expressions (Optional) ===
+අද උදේ=this morning
+අද සවස=this evening
+හෙට උදේ=tomorrow morning
+හෙට සවස=tomorrow evening
+ඊයේ උදේ=yesterday morning
+ඊයේ සවස=yesterday evening
+ඉරිදා උදේ=sunday morning
+ඉරිදා සවස=sunday evening
+සවසට=in the evening
+උදේට=in the morning
+
+# === Relative Durations ===
+
+පැය 1කින්=in 1 hour
+පැය 2කින්=in 2 hours
+පැය 3කින්=in 3 hours
+පැය 4කින්=in 4 hours
+පැය 5කින්=in 5 hours
+මිනිත්තු 1කින්=in 1 minute
+මිනිත්තු 5කින්=in 5 minutes
+මිනිත්තු 10කින්=in 10 minutes
+මිනිත්තු 30කින්=in 30 minutes
+සතියක්කින්=in a week
+මාසයක්කින්=in a month
+අවුරුද්දකින්=in a year
+
+
+මැදියමට=at midnight
+අලුයමට=at dawn
+
+# === Extra Conversational Words ===
+දැන්=now
+තත්පරයකින්=in a second
+එක් වාරයකින්=once
+දැන්ම=right now
+මීට පස්සේ=after this
+ඊළඟ=next
+මීළඟ=next
+
+# Time phrases / named times
+උදේ=morning
+පෙරවරු=morning
+දවල්=afternoon
+ප.ව=afternoon
+පස්වරු=afternoon
+සවස=evening
+රාත්‍රී=night
+මැදියම=midnight
+අලුයම=dawn
+
+ඊළඟ දිනය=day after tomorrow
+හෙට පසුව=day after tomorrow
+පෙර දිනය=day before yesterday
+ඊයේ කලින්=day before yesterday
+
+මෙම සතිය=this week
+ඊළඟ සතිය=next week
+පසුගිය සතිය=last week
+මෙම සති අන්තය=this weekend
+ඊළඟ සති අන්තය=next weekend
+
+# Relative durations (future)
+දින (\\d+)කින්=in X days
+සති (\\d+)කින්=in X weeks
+මාස (\\d+)කින්=in X months
+
+# Relative durations (past)
+දින (\\d+)කට පෙර=X days ago
+සති (\\d+)කට පෙර=X weeks ago
+මාස (\\d+)කට පෙර=X months ago
